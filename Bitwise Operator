@@ -1,0 +1,34 @@
+1. Write a program to apply bitwise OR, AND and NOT operators on bit level.
+#include <stdio.h>
+
+int main() {
+    unsigned int a = 12;  // 1100 in binary
+    unsigned int b = 10;  // 1010 in binary
+
+    // Bitwise operations
+    unsigned int andResult = a & b;   // AND
+    unsigned int orResult  = a | b;   // OR
+    unsigned int notA      = ~a;      // NOT (1's complement)
+
+    printf("a = %u\n", a);
+    printf("b = %u\n", b);
+    printf("\nBitwise AND (a & b) = %u\n", andResult);
+    printf("Bitwise OR  (a | b) = %u\n", orResult);
+    printf("Bitwise NOT (~a)    = %u\n", notA);
+    return 0;
+}
+
+
+2. Write a program to apply left shift and right shift operator.
+#include <stdio.h>
+
+int main() 
+{
+    unsigned int a = 5;   // 0101 in binary
+    unsigned int leftShift  = a << 1;   // Shift left by 1 bit
+    unsigned int rightShift = a >> 1;   // Shift right by 1 bit
+    printf("Original value a = %u\n", a);
+    printf("Left Shift  (a << 1) = %u\n", leftShift);   // 0101 -> 1010 (10)
+    printf("Right Shift (a >> 1) = %u\n", rightShift);  // 0101 -> 0010 (2)
+    return 0;
+}
